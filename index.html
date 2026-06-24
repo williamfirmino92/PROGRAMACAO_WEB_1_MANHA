@@ -25,13 +25,13 @@
     }
 
     :root {
-      --blue: #dc2626;
-      --blue-deep: #7f1d1d;
-      --blue-mid: #ef4444;
-      --blue-glow: #f87171;
-      --blue-soft: #fff1f2;
-      --blue-muted: #fca5a5;
-      --blue-border: #fecaca;
+      --vinho: #dc2626;
+      --vinho-deep: #7f1d1d;
+      --vinho-mid: #ef4444;
+      --vinho-glow: #f87171;
+      --vinho-soft: #fff1f2;
+      --vinho-muted: #fca5a5;
+      --vinho-border: #fecaca;
       --bg: #ffffff;
       --surface: #ffffff;
       --surface2: #fdf2f2;
@@ -76,7 +76,7 @@
     }
 
     .topbar-brand .badge {
-      background: var(--blue-deep);
+      background: var(--vinho-deep);
       color: #fff;
       font-family: 'DM Mono', monospace;
       font-size: 10px;
@@ -108,8 +108,8 @@
     }
 
     .topbar-nav a:hover {
-      color: var(--blue-deep);
-      background: var(--blue-soft);
+      color: var(--vinho-deep);
+      background: var(--vinho-soft);
     }
 
     /* ─── HERO ───────────────────────────── */
@@ -155,7 +155,7 @@
       font-family: 'DM Mono', monospace;
       font-size: 11px;
       font-weight: 500;
-      color: var(--blue-muted);
+      color: var(--vinho-muted);
       letter-spacing: .08em;
       text-transform: uppercase;
       margin-bottom: 20px;
@@ -166,7 +166,7 @@
       display: inline-block;
       width: 20px;
       height: 1px;
-      background: var(--blue-glow);
+      background: var(--vinho-glow);
     }
 
     .hero h1 {
@@ -182,7 +182,7 @@
     .hero h1 em {
       font-style: italic;
       font-weight: 300;
-      color: var(--blue-glow);
+      color: var(--vinho-glow);
     }
 
     .hero-desc {
@@ -220,7 +220,7 @@
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: var(--blue-glow);
+      background: var(--vinho-glow);
       flex-shrink: 0;
     }
 
@@ -243,7 +243,7 @@
       font-family: 'Fraunces', serif;
       font-size: 22px;
       font-weight: 700;
-      color: var(--blue-deep);
+      color: var(--vinho-deep);
       letter-spacing: -.01em;
       white-space: nowrap;
     }
@@ -277,7 +277,7 @@
       font-weight: 500;
       letter-spacing: .1em;
       text-transform: uppercase;
-      color: var(--blue);
+      color: var(--vinho);
       margin-bottom: 12px;
     }
 
@@ -292,7 +292,7 @@
       height: 48px;
       border-radius: 50%;
       overflow: hidden;
-      background: linear-gradient(135deg, var(--blue-mid), var(--blue-deep));
+      background: linear-gradient(135deg, var(--vinho-mid), var(--vinho-deep));
       display: flex;
       align-items: center;
       justify-content: center;
@@ -336,7 +336,7 @@
       width: 5px;
       height: 5px;
       border-radius: 50%;
-      background: var(--blue);
+      background: var(--vinho);
       flex-shrink: 0;
       margin-top: 8px;
     }
@@ -353,7 +353,7 @@
     .cronograma-header {
       display: grid;
       grid-template-columns: 80px 1fr 160px 130px;
-      background: var(--blue-deep);
+      background: var(--vinho-deep);
       padding: 10px 20px;
     }
 
@@ -380,14 +380,14 @@
     }
 
     .cronograma-row:hover {
-      background: var(--blue-soft);
+      background: var(--vinho-soft);
     }
 
     .crono-aula {
       font-family: 'DM Mono', monospace;
       font-size: 12px;
       font-weight: 500;
-      color: var(--blue);
+      color: var(--vinho);
     }
 
     .crono-tema {
@@ -418,9 +418,9 @@
     }
 
     .status-current {
-      background: var(--blue-soft);
-      color: var(--blue);
-      border: 1px solid var(--blue-border);
+      background: var(--vinho-soft);
+      color: var(--vinho);
+      border: 1px solid var(--vinho-border);
     }
 
     .status-next {
@@ -470,7 +470,7 @@
       left: 0;
       right: 0;
       height: 3px;
-      background: linear-gradient(90deg, var(--blue-deep), var(--blue-glow));
+      background: linear-gradient(90deg, var(--vinho-deep), var(--vinho-glow));
       transform: scaleX(0);
       transform-origin: left;
       transition: transform .25s ease;
@@ -479,7 +479,7 @@
     .apostila-card:hover {
       transform: translateY(-3px);
       box-shadow: var(--shadow-lg);
-      border-color: var(--blue-border);
+      border-color: var(--vinho-border);
     }
 
     .apostila-card:hover::before {
@@ -492,14 +492,14 @@
       font-weight: 500;
       letter-spacing: .1em;
       text-transform: uppercase;
-      color: var(--blue);
+      color: var(--vinho);
     }
 
     .card-title {
       font-family: 'Fraunces', serif;
       font-size: 19px;
       font-weight: 700;
-      color: var(--blue-deep);
+      color: var(--vinho-deep);
       line-height: 1.25;
       letter-spacing: -.01em;
     }
@@ -521,10 +521,10 @@
       font-size: 11px;
       font-weight: 500;
       padding: 2px 9px;
-      background: var(--blue-soft);
-      color: var(--blue-deep);
+      background: var(--vinho-soft);
+      color: var(--vinho-deep);
       border-radius: 20px;
-      border: 1px solid var(--blue-border);
+      border: 1px solid var(--vinho-border);
     }
 
     .card-footer {
@@ -547,18 +547,18 @@
       gap: 5px;
       font-size: 13px;
       font-weight: 600;
-      color: var(--blue);
-      background: var(--blue-soft);
-      border: 1px solid var(--blue-border);
+      color: var(--vinho);
+      background: var(--vinho-soft);
+      border: 1px solid var(--vinho-border);
       padding: 6px 14px;
       border-radius: 7px;
       transition: background .15s, color .15s;
     }
 
     .apostila-card:hover .card-cta {
-      background: var(--blue);
+      background: var(--vinho);
       color: #fff;
-      border-color: var(--blue);
+      border-color: var(--vinho);
     }
 
     /* Card em breve */
@@ -613,7 +613,7 @@
 
     .placeholder-inner .plus {
       font-size: 28px;
-      color: var(--blue-muted);
+      color: var(--vinho-muted);
       display: block;
       margin-bottom: 6px;
     }
@@ -621,6 +621,175 @@
     .placeholder-inner span {
       font-size: 13px;
       color: var(--muted);
+    }
+
+    /* ─── CICLO AVALIATIVO CARD ─────────── */
+    .avaliativo-card {
+      grid-column: 1 / -1;
+      display: flex;
+      background: var(--surface);
+      border: 1px solid var(--vinho-border);
+      border-left: 4px solid var(--vinho);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .avaliativo-main {
+      flex: 1;
+      padding: 32px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .avaliativo-eyebrow {
+      font-family: 'DM Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--vinho);
+    }
+
+    .avaliativo-title {
+      font-family: 'Fraunces', serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--vinho-deep);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+    }
+
+    .avaliativo-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 560px;
+    }
+
+    .avaliativo-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .avaliativo-tag {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 3px 12px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      color: var(--muted);
+      background: var(--surface2);
+    }
+
+    .avaliativo-tag-pts {
+      border-color: var(--vinho-border);
+      color: var(--vinho);
+      background: var(--vinho-soft);
+    }
+
+    .avaliativo-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .avaliativo-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--vinho-deep);
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 700;
+      font-family: 'DM Mono', monospace;
+      padding: 10px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background .15s;
+    }
+
+    .avaliativo-btn-primary:hover {
+      background: var(--vinho);
+    }
+
+    .avaliativo-btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--vinho-soft);
+      color: var(--vinho);
+      font-size: 13.5px;
+      font-weight: 700;
+      font-family: 'DM Mono', monospace;
+      padding: 10px 22px;
+      border-radius: 8px;
+      border: 1px solid var(--vinho-border);
+      text-decoration: none;
+      transition: background .15s, color .15s;
+    }
+
+    .avaliativo-btn-secondary:hover {
+      background: var(--vinho);
+      color: #fff;
+      border-color: var(--vinho);
+    }
+
+    .avaliativo-stats {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 24px;
+      padding: 32px 40px;
+      background: var(--vinho-soft);
+      border-left: 1px solid var(--vinho-border);
+      min-width: 180px;
+      text-align: center;
+    }
+
+    .avaliativo-stat-num {
+      font-family: 'DM Mono', monospace;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--vinho);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .avaliativo-stat-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--vinho-deep);
+      opacity: .7;
+    }
+
+    /* dark mode para o avaliativo card */
+    body.dark .avaliativo-stats {
+      background: #330a0a;
+      border-color: #4d1111;
+    }
+
+    @media (max-width: 760px) {
+      .avaliativo-card {
+        flex-direction: column;
+      }
+
+      .avaliativo-stats {
+        flex-direction: row;
+        border-left: none;
+        border-top: 1px solid var(--vinho-border);
+        justify-content: space-around;
+        min-width: unset;
+      }
+
+      .avaliativo-main {
+        padding: 24px 20px;
+      }
     }
 
     /* ─── RECURSOS ───────────────────────── */
@@ -645,15 +814,15 @@
 
     .recurso-card:hover {
       box-shadow: var(--shadow);
-      border-color: var(--blue-border);
+      border-color: var(--vinho-border);
     }
 
     .recurso-icon {
       width: 36px;
       height: 36px;
       border-radius: 8px;
-      background: var(--blue-soft);
-      border: 1px solid var(--blue-border);
+      background: var(--vinho-soft);
+      border: 1px solid var(--vinho-border);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -785,8 +954,8 @@
     }
 
     .theme-toggle:hover {
-      background: var(--blue-soft);
-      border-color: var(--blue-border);
+      background: var(--vinho-soft);
+      border-color: var(--vinho-border);
     }
   </style>
   <script>if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark-pre');</script>
@@ -880,10 +1049,10 @@
           Sistemas — Turno Manhã · Módulo 4</p>
         <div style="display:flex; flex-wrap:wrap; gap:8px;">
           <span
-            style="background:var(--blue-soft);border:1px solid var(--blue-border);color:var(--blue-deep);font-size:12px;padding:3px 10px;border-radius:6px;font-family:'DM Mono',monospace">80h
+            style="background:var(--vinho-soft);border:1px solid var(--vinho-border);color:var(--vinho-deep);font-size:12px;padding:3px 10px;border-radius:6px;font-family:'DM Mono',monospace">80h
             / semestre</span>
           <span
-            style="background:var(--blue-soft);border:1px solid var(--blue-border);color:var(--blue-deep);font-size:12px;padding:3px 10px;border-radius:6px;font-family:'DM Mono',monospace">Java
+            style="background:var(--vinho-soft);border:1px solid var(--vinho-border);color:var(--vinho-deep);font-size:12px;padding:3px 10px;border-radius:6px;font-family:'DM Mono',monospace">Java
             21</span>
           <span
             style="background:#fee2e2;border:1px solid #fca5a5;color:#7f1d1d;font-size:12px;padding:3px 10px;border-radius:6px;font-family:'DM Mono',monospace">2026.1</span>
@@ -1049,6 +1218,41 @@
         </div>
       </div>
 
+      <!-- Ciclo Avaliativo — Caça aos Erros Spring Boot -->
+      <div class="avaliativo-card">
+        <div class="avaliativo-main">
+          <div class="avaliativo-eyebrow">— Atividade em aberto</div>
+          <div class="avaliativo-title">Caça aos Erros —<br>Sistema Escolar Spring Boot</div>
+          <p class="avaliativo-desc">Um projeto Spring Boot com <strong>8 erros intencionais</strong> espalhados pelos
+            arquivos. Identifique, comente e corrija cada erro para que o sistema suba sem falhas. Entrega via GitHub
+            até <strong>03/07/2026 às 23:00</strong>.</p>
+          <div class="avaliativo-tags">
+            <span class="avaliativo-tag">Java 17</span>
+            <span class="avaliativo-tag">Spring Boot 3</span>
+            <span class="avaliativo-tag avaliativo-tag-pts">100 pts</span>
+          </div>
+          <div class="avaliativo-actions">
+            <a class="avaliativo-btn-primary" href="./apostilas/atividade-spring-erros.html">Ver enunciado →</a>
+            <a class="avaliativo-btn-secondary" href="https://github.com/williamfirmino92/sistema_escolar_java"
+              target="_blank">⬇ Baixar projeto no GitHub</a>
+          </div>
+        </div>
+        <div class="avaliativo-stats">
+          <div class="avaliativo-stat">
+            <div class="avaliativo-stat-num">08</div>
+            <div class="avaliativo-stat-label">Erros para encontrar</div>
+          </div>
+          <div class="avaliativo-stat">
+            <div class="avaliativo-stat-num">100</div>
+            <div class="avaliativo-stat-label">Pontos no total</div>
+          </div>
+          <div class="avaliativo-stat">
+            <div class="avaliativo-stat-num">03/07</div>
+            <div class="avaliativo-stat-label">Prazo de entrega</div>
+          </div>
+        </div>
+      </div>
+
     </div>
 
     <!-- ── Cronograma ── -->
@@ -1198,8 +1402,8 @@
       });
       navLinks.forEach(a => {
         const active = a.getAttribute('href') === '#' + current;
-        a.style.color = active ? 'var(--blue-deep)' : '';
-        a.style.background = active ? 'var(--blue-soft)' : '';
+        a.style.color = active ? 'var(--vinho-deep)' : '';
+        a.style.background = active ? 'var(--vinho-soft)' : '';
       });
     });
 
